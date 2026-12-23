@@ -1,4 +1,8 @@
+<p align="center">
+  <img src="banner.webp.png" width="100%" alt="Ryan Matheus S. Nogueira">
+</p>
 
+<br>
 <h1 align="center">Ryan Matheus S. Nogueira</h1>
 
 <h3 align="center">Profissional de Tecnologia</h3>
