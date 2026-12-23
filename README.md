@@ -48,3 +48,11 @@ Em desenvolvimento: projetos acadêmicos e práticos relacionados à infraestrut
 <p align="center">
   Desenvolvido por Ryan Matheus S. Nogueira
 </p>
+## Estatísticas do GitHub
+
+<p align="center">
+  <img height="180em"
+    src="https://github-readme-stats.vercel.app/api?username=ryan1103matheuss-arch&show_icons=true&theme=transparent&title_color=2F81F7&icon_color=2F81F7&text_color=C9D1D9&hide_border=true"/>
+  <img height="180em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryan1103matheuss-arch&layout=compact&theme=transparent&title_color=2F81F7&text_color=C9D1D9&hide_border=true"/>
+</p>
