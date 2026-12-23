@@ -1,58 +1,83 @@
-<p align="center">
-  <img src="banner.webp.png" width="100%" alt="Ryan Matheus S. Nogueira">
-</p>
+
+<div align="center">
+
+<img src="banner.webp.png" width="100%" alt="Ryan Matheus - Tecnologia">
 
 <br>
-<h1 align="center">Ryan Matheus S. Nogueira</h1>
 
-<h3 align="center">Profissional de Tecnologia</h3>
+# RYAN MATHEUS S. NOGUEIRA
 
-<p align="center">
-  Tecnologia | Infraestrutura | Redes | Análise de Dados
-</p>
+### PROFISSIONAL DE TECNOLOGIA
 
----
+**Infraestrutura • Redes • Dados • Cloud**
 
-## Sobre mim
+<br>
 
-Olá! Sou Ryan Matheus, profissional de Tecnologia, interessado em infraestrutura de TI, redes de computadores, análise de dados e soluções tecnológicas.
+<a href="https://github.com/ryan1103matheuss-arch">
+  <img src="https://img.shields.io/badge/GitHub-Perfil-0D1117?style=for-the-badge&logo=github&logoColor=white">
+</a>
+<img src="https://img.shields.io/badge/Technology-Professional-1677FF?style=for-the-badge">
 
-Tenho interesse em desenvolver meus conhecimentos e habilidades, participando de projetos que envolvam tecnologia, organização de infraestrutura e análise de informações.
-
-## Áreas de interesse
-
-- Infraestrutura de TI
-- Redes de computadores
-- Análise de dados e Business Intelligence
-- Computação em nuvem
-- Administração de sistemas
-
-## Tecnologias e ferramentas
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=azure,linux,windows,python,mysql,git,vscode" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-0086D6?style=for-the-badge&logo=cisco&logoColor=white"/>
-</p>
-
-## Projetos
-
-Em desenvolvimento: projetos acadêmicos e práticos relacionados à infraestrutura de redes, tecnologia e análise de dados.
+</div>
 
 ---
 
-<p align="center">
-  Desenvolvido por Ryan Matheus S. Nogueira
-</p>
-## Estatísticas do GitHub
+## 01 / TECNOLOGIAS
 
-<p align="center">
-  <img height="180em"
-    src="https://github-readme-stats.vercel.app/api?username=ryan1103matheuss-arch&show_icons=true&theme=transparent&title_color=2F81F7&icon_color=2F81F7&text_color=C9D1D9&hide_border=true"/>
-  <img height="180em"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryan1103matheuss-arch&layout=compact&theme=transparent&title_color=2F81F7&text_color=C9D1D9&hide_border=true"/>
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=azure,linux,windows,python,mysql,git,vscode&theme=dark" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/POWER_BI-0D1117?style=for-the-badge&logo=powerbi&logoColor=F2C811">
+<img src="https://img.shields.io/badge/EXCEL-0D1117?style=for-the-badge&logo=microsoftexcel&logoColor=217346">
+<img src="https://img.shields.io/badge/CISCO-0D1117?style=for-the-badge&logo=cisco&logoColor=00BCEB">
+
+</div>
+
+---
+
+## 02 / ÁREAS DE ATUAÇÃO
+
+| ÁREA | FOCO |
+|:---|:---|
+| Infraestrutura | Ambientes e equipamentos de TI |
+| Redes | Cabeamento, VLANs e conectividade |
+| Análise de dados | SQL, Excel e Power BI |
+| Cloud Computing | Microsoft Azure |
+| Sistemas | Linux e Windows |
+
+---
+
+## 03 / PROJETOS
+
+<div align="center">
+
+<a href="https://github.com/ryan1103matheuss-arch">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ryan1103matheuss-arch&repo=ryan1103matheuss-arch&theme=transparent&title_color=2788FF&text_color=C9D1D9&icon_color=2788FF&hide_border=true">
+</a>
+
+</div>
+
+---
+
+## 04 / GITHUB ANALYTICS
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ryan1103matheuss-arch&show_icons=true&hide_border=true&theme=transparent&title_color=2788FF&icon_color=2788FF&text_color=C9D1D9">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryan1103matheuss-arch&layout=compact&hide_border=true&theme=transparent&title_color=2788FF&text_color=C9D1D9">
+
+</div>
+
+---
+
+<div align="center">
+
+**RYAN MATHEUS S. NOGUEIRA**
+
+<sub>TECHNOLOGY • INFRASTRUCTURE • DATA</sub>
+
+</div>
