@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="banner.webp.png" width="100%" alt="Ryan Matheus - Tecnologia">
+<img src="./banner.png" width="100%" />
 
 <br>
 
